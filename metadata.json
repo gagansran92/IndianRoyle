@@ -1,0 +1,6 @@
+{
+  "name": "Indus Fire: Bharat Royale",
+  "description": "Lightweight 3D Battle Royale game set across an Indian battleground with regional Indian server rooms, Gloo Walls, vehicles, 360° drop-zone scout, and PC/mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
